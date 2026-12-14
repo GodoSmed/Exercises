@@ -4,6 +4,7 @@
 
 #include <iostream>
 #include <string>
+
 int main() {
   int n, total = 0;
   std::string in;

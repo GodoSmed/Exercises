@@ -3,6 +3,7 @@
 */
 
 #include <iostream>
+
 int main(){
 	int n, P, V, T, total = 0;
 	std::cin >> n;

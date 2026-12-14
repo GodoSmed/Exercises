@@ -24,7 +24,7 @@ int main() {
   std::cin >> n;
 
   int A[m][n], am = m, an = n;
-  
+
   std::cout << "A Values: " << std::endl;
   for (int i = 0; i < m; i++) {
     for (int j = 0; j < n; j++) {
